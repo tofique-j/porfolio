@@ -3,30 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Model Viewer Test</title>
-  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
-  <style>
-    html, body {
-      margin: 0;
-      height: 100%;
-      background: #ffffff;
-    }
-    model-viewer {
-      width: 100%;
-      height: 100vh;
-      background: #ffffff;
-    }
-  </style>
-</head>
-<body>
-  <model-viewer
-<!doctype html>
-
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Einzelsofa-Luzern</title>
+  <title>Einzelsofa Luzern – Tawfiq Yousef</title>
 
   <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 
@@ -48,10 +25,9 @@
       width: 100%;
       height: 100%;
       background: transparent;
+      --progress-bar-color: #888888;
+      --progress-bar-height: 3px;
     }
-
-    /* Title (Apple style) */
-
 
     /* Soft ground shadow enhancement */
     .fake-shadow {
@@ -65,47 +41,28 @@
       filter: blur(50px);
       pointer-events: none;
     }
-
   </style>
-
 </head>
 
 <body>
+  <div class="container">
+    <model-viewer
+      src="./Einzelsofa-Luzern.glb"
+      alt="Einzelsofa Luzern, 3D model by Tawfiq Yousef"
+      camera-controls
+      auto-rotate
+      auto-rotate-delay="0"
+      rotation-per-second="6deg"
+      interaction-prompt="none"
+      environment-image="neutral"
+      exposure="0.85"
+      shadow-intensity="1"
+      shadow-softness="0.05"
+      camera-orbit="45deg 75deg auto"
+      field-of-view="30deg">
+    </model-viewer>
 
-<div class="container">
-
-
-
-<model-viewer
-src="./Einzelsofa-Luzern.glb"
-
-```
-camera-controls
-auto-rotate
-auto-rotate-delay="0"
-rotation-per-second="6deg"
-
-interaction-prompt="none"
-
-environment-image="neutral"
-exposure="0.85"
-
-shadow-intensity="1"
-shadow-softness="0.05"
-
-camera-orbit="45deg 75deg 3m"
-field-of-view="30deg">
-```
-
-  </model-viewer>
-
-  <div class="fake-shadow"></div>
-
-</div>
-
-</body>
-</html>
-
-  </model-viewer>
+    <div class="fake-shadow"></div>
+  </div>
 </body>
 </html>
